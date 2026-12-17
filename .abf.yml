@@ -1,4 +1,4 @@
 sources:
   librsvg-2.40.21.tar.xz: 063d1ca696633d43c462e1ca3e8be3145559d954
-  librsvg-2.63.4.tar.xz: 4fc366cae5bf70d92541e585c95e8e05fbc0995d
-  vendor.tar.xz: 3eede78ea1d109bfa2c1ad94db95288d48c8cf32
+  librsvg-2.63.5.tar.xz: 3dccd6d824a11cbd6b52e65d1f836c10810818ba
+  vendor.tar.xz: 6643477e0b87bd5e899236b235af0f8ba6d21ee6
